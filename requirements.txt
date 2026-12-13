@@ -1,0 +1,21 @@
+# Numerical computation and data manipulation
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+
+# Data visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Audio processing
+librosa==1.0.1
+soundfile==0.14.0
+
+# Jupyter notebook support
+ipykernel==7.4.0
+
+# Environment configuration
+python-dotenv==1.2.4
+
+# Progress tracking
+tqdm==4.70.1

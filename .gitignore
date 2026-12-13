@@ -1,0 +1,80 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials*.json
+client_secret*.json
+token.json
+*.pem
+*.key
+
+# Dataset directories
+data/
+datasets/
+DEAM/
+MEMD_audio/
+annotations/
+metadata/
+processed/
+spectrograms/
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+
+# Compressed datasets
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Processed data
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Trained model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.pkl
+*.onnx
+
+# Training outputs
+checkpoints/
+logs/
+runs/
+experiments/
+generated_audio/
+
+# Personal experimentation
+scratch/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
