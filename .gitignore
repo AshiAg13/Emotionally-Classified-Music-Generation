@@ -78,3 +78,32 @@ scratch/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Dataset annotation files
+arousal.csv
+valence.csv
+labels.csv
+labels_preview.csv
+
+# Private dataset directories
+Datasets/
+Downloads/
+Private-Emotionally-Classified-Music-Generation/
+
+# Authentication and credentials
+*.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+service_account*.json
+token.json
+*.pem
+*.key
+*.pfx
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Local experiments
+scratch/

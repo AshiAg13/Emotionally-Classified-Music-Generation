@@ -1,22 +1,31 @@
-## Week 1 — Audio Preprocessing and Dataset Exploration
+## Week 1 - Audio Signal Processing and Dataset Preparation
+
+### Objective
+
+Develop a preprocessing pipeline that converts music recordings
+into Log-Mel spectrograms paired with continuous arousal and
+valence emotion labels.
 
 ### Dataset
 
-This project uses the DEAM (Database for Emotional Analysis
-of Music) dataset containing 1,802 music recordings with
-continuous arousal and valence annotations.
+This project uses the DEAM dataset containing 1,802 music
+recordings with continuous emotion annotations.
 
-Dataset: https://cvml.unige.ch/databases/DEAM/
+Official dataset:
+https://cvml.unige.ch/databases/DEAM/
 
-### Preprocessing Pipeline
+### Topics Covered
 
-1. Load audio recordings and convert them to mono.
-2. Resample audio to 22,050 Hz.
-3. Extract overlapping 10-second audio segments.
-4. Align dynamic emotion annotations using timestamps.
-5. Calculate mean arousal and valence for each segment.
-6. Generate Log-Mel spectrograms.
-7. Split recordings into training, validation and test sets.
+- Digital audio fundamentals
+- Waveform analysis
+- Audio resampling
+- Fast Fourier Transform (FFT)
+- Short-Time Fourier Transform (STFT)
+- Mel filter banks
+- Log-Mel spectrograms
+- Audio segmentation
+- Emotion annotation alignment
+- Dataset validation
 
 ### Preprocessing Configuration
 
@@ -25,22 +34,23 @@ Dataset: https://cvml.unige.ch/databases/DEAM/
 | Sampling rate | 22050 Hz |
 | Clip duration | 10 seconds |
 | Step size | 5 seconds |
+| Overlap | 50% |
 | FFT size | 2048 |
 | Hop length | 512 |
 | Mel bands | 128 |
-| Spectrogram shape | (128, 431) |
-| Annotation frequency | 2 Hz |
+| Spectrogram dimensions | 128 x 431 |
+| Annotation sampling rate | 2 Hz |
 
 ### Dataset Statistics
 
 | Metric | Value |
 |---|---:|
 | Original recordings | 1802 |
-| Total clips | 11162 |
+| Generated clips | 11162 |
 | Training clips | 8661 |
 | Validation clips | 1157 |
 | Testing clips | 1344 |
-| Missing label-table values | 0 |
+| Missing values in labels | 0 |
 | Duplicate filenames | 0 |
 | Recordings shared across splits | 0 |
 | Arousal-valence correlation | 0.400 |
@@ -49,20 +59,19 @@ Dataset: https://cvml.unige.ch/databases/DEAM/
 
 Create and activate a Python virtual environment.
 
-Install dependencies using:
+Install the required dependencies:
 
     python -m pip install -r requirements.txt
 
-### Dataset Configuration
+### Configuration
 
-Download the DEAM audio and annotation archives from
-the official dataset website.
+Download and extract the DEAM audio and annotation archives
+from the official dataset website.
 
-Create a .env file using .env.example as a template.
+Create a .env file using .env.example as a template and
+configure PRIVATE_ROOT to point to your local storage directory.
 
-Set PRIVATE_ROOT to the local private storage directory.
-
-Expected directory structure:
+Expected dataset directory structure:
 
     PRIVATE_ROOT/
         Datasets/
@@ -73,36 +82,22 @@ Expected directory structure:
                         dynamic (per second annotations)/
                 metadata/
 
-### Running Preprocessing
+### Execution
 
-Test preprocessing on five recordings:
+Test the preprocessing pipeline on five recordings:
 
     python -m src.preprocessing --limit 5
 
-Process the complete dataset:
+Process the entire dataset:
 
     python -m src.preprocessing
 
-Generated spectrograms and emotion labels are stored
-inside PRIVATE_ROOT/processed/.
+The pipeline generates spectrograms and corresponding emotion
+labels inside the private processed directory.
 
-### Technologies
+### Project Progress
 
-- Python
-- NumPy
-- Pandas
-- Librosa
-- Matplotlib
-- Seaborn
-- SciPy
-
-### Current Progress
-
-- [x] Dataset exploration
-- [x] Audio signal processing
-- [x] Emotion annotation alignment
-- [x] Log-Mel spectrogram generation
-- [x] Dataset preprocessing and validation
-- [ ] CNN emotion prediction
-- [ ] Emotion-conditioned music generation
-- [ ] Gradio application
+- [x] Week 1 - Audio DSP and dataset preprocessing
+- [ ] Week 2 - Emotion prediction using CNN
+- [ ] Week 3 - Emotion-conditioned music generation
+- [ ] Week 4 - Audio synthesis and interactive demo
