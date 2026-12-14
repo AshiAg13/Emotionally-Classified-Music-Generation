@@ -1,0 +1,40 @@
+# Global project configuration (Day 1 baseline)
+seed: 42
+
+paths:
+  deam_raw_dir: data/raw/deam
+  vgmidi_raw_dir: data/raw/vgmidi
+  processed_dir: data/processed
+  models_dir: models
+  outputs_dir: outputs
+
+audio:
+  sample_rate: 22050
+  mono: true
+  clip_seconds: 10.0
+  deam_dynamic_start_sec: 15.0
+  n_fft: 2048
+  hop_length: 512
+  n_mels: 128
+  fmin: 20.0
+  fmax: 11025.0
+  top_db: 80.0
+  rms_floor: 1.0e-4
+  target_rms: 0.1
+
+symbolic:
+  pitch_range: [21, 108]
+  use_tempos: true
+  num_tempos: 32
+  tempo_range: [40, 250]
+  beat_res_0_4: 8
+  beat_res_4_12: 4
+  num_velocities: 16
+  window_seconds: 10.0
+  hop_seconds: 10.0 # Measured Day 1: non-overlapping yields 50,244 total windows (2,194 labelled + 48,050 unlabelled)
+  max_windows_per_piece: 24 # Prevents 3,073s outlier track from dominating
+  max_seq_len: null # Locked after arousal-stratified token measurement
+
+splits:
+  deam_train_val_test: [0.70, 0.15, 0.15]
+  vgmidi_train_val_test: [0.80, 0.10, 0.10]

@@ -1,0 +1,34 @@
+# Raw & processed datasets (DEAM audio from FMA/Jamendo/MedleyDB must NEVER be committed)
+data/
+!data/.gitkeep
+
+# Local environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated artifacts & large files
+outputs/
+!outputs/.gitkeep
+*.wav
+*.mp3
+*.mid
+*.midi
+*.npy
+*.npz
+!models/mel_stats.npz
+*.zip
+*.tar.gz
+*.sf2
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
