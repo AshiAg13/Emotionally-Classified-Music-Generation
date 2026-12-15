@@ -37,4 +37,5 @@ underlying emotion representation.
 Python, PyTorch, miditok / pretty_midi, NumPy
 
 ## Status
-Initial proposal. The method will be refined as work progresses.
+Planning stage. See [PLAN.md](PLAN.md) for the detailed method,
+evaluation, timeline and risks.
