@@ -1,0 +1,37 @@
+# Datasets and generated outputs (never commit raw audio or large arrays)
+data/
+outputs/
+!data/.gitkeep
+!outputs/.gitkeep
+
+# Python & environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Audio, spectrograms, archives, and model checkpoints
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.zip
+*.tar.gz
+*.7z
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
