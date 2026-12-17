@@ -1,0 +1,28 @@
+seed: 42
+
+paths:
+  deam_raw_dir: data/raw/deam
+  pmemo_raw_dir: data/raw/pmemo
+  processed_dir: data/processed
+  outputs_dir: outputs/week1
+
+audio:
+  sample_rate: 22050
+  mono: true
+  clip_seconds: 10.0       # Target 5s-15s segment length
+  deam_dynamic_start_sec: 15.0
+  n_fft: 2048
+  hop_length: 512
+  n_mels: 128
+  fmin: 20.0
+  fmax: 11025.0
+  top_db: 80.0
+  rms_floor: 1.0e-4        # Skip near-silent segments
+  max_clips_per_track: 3   # Avoid over-representing single long tracks
+
+labels:
+  target_range: [-1.0, 1.0]
+  quadrant_threshold: 0.0  # Threshold on normalized [-1, 1] Valence & Arousal
+
+splits:
+  train_val_test: [0.70, 0.15, 0.15]
