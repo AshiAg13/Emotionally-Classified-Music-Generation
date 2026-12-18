@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+pytest
+#torch/torchvision/torchaudio must be installed via PyTorch's cu128 index URL on RTX 50-series gpu rather than default PyPI 
+torch 
+torchvision
+torchaudio
+
+librosa
+soundfile
+vocos
+matplotlib

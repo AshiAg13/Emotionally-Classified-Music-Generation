@@ -1,0 +1,14 @@
+[project]
+name = "emotional-music-gen"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["-ra", "--strict-markers"]
+markers = [
+    "gpu: tests that require a CUDA-capable GPU",
+    "vocos: tests that require the Vocos model loaded",
+]

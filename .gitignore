@@ -1,0 +1,16 @@
+.venv/
+data/
+weights/
+scratch/
+*.pt
+*.pth
+*.safetensors
+*.sf2
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.mypy_cache/
